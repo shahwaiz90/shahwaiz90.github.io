@@ -10,8 +10,7 @@ Your privacy is very important to us. This Privacy Policy explains how we handle
 ## 1. Information We Collect
 
 ### a. Information You Provide  
-We do **not** require any account registration or personal data to use Easy Quran.  
-If you contact us for support or feedback, we may collect the information you voluntarily share, such as your name and email address.
+We do **not** require any account registration or personal data to use Easy Quran.   
 
 ### b. Automatically Collected Information  
 The app may collect limited, non-personal data to improve performance, such as:
@@ -39,7 +38,7 @@ We **never** sell, rent, or share your information for advertising or tracking.
 
 ## 3. Data Storage and Security
 
-- All Quran text, translations, and tafseer data are stored **locally** on your device.  
+- All Quran text, translations, and tafseer data are taken from github and are stored **locally** in your device for offline use.
 - No personal information is transmitted to our servers.  
 - Temporary preferences (e.g., theme, last-read verse) remain only on your device.  
 - We take reasonable measures to keep your data secure and private.
