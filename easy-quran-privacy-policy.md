@@ -1,37 +1,100 @@
-## Welcome to GitHub Pages
+# Privacy Policy for Easy Quran
 
-You can use the [editor on GitHub](https://github.com/shahwaiz90/shahwaiz90.github.io/edit/master/index.md) to maintain and preview the content for your website in Markdown files.
+**Effective Date:** October 2025  
 
-Whenever you commit to this repository, GitHub Pages will run [Jekyll](https://jekyllrb.com/) to rebuild the pages in your site, from the content in your Markdown files.
+Welcome to **Easy Quran** (“we”, “our”, or “us”).  
+Your privacy is very important to us. This Privacy Policy explains how we handle your information when you use the **Easy Quran** mobile application.
 
-### Markdown
+---
 
-Markdown is a lightweight and easy-to-use syntax for styling your writing. It includes conventions for
+## 1. Information We Collect
 
-```markdown
-Syntax highlighted code block
+### a. Information You Provide  
+We do **not** require any account registration or personal data to use Easy Quran.  
+If you contact us for support or feedback, we may collect the information you voluntarily share, such as your name and email address.
 
-# Header 1
-## Header 2
-### Header 3
+### b. Automatically Collected Information  
+The app may collect limited, non-personal data to improve performance, such as:
+- Device model and OS version  
+- App version and crash logs  
+- Anonymous usage analytics (if enabled)  
 
-- Bulleted
-- List
+This data helps us enhance app stability and user experience.
 
-1. Numbered
-2. List
+### c. No Sensitive Data  
+We **do not** collect or store any religious, biometric, or financial information.
 
-**Bold** and _Italic_ and `Code` text
+---
 
-[Link](url) and ![Image](src)
-```
+## 2. How We Use Information
 
-For more details see [GitHub Flavored Markdown](https://guides.github.com/features/mastering-markdown/).
+Collected information (if any) is used solely to:
+- Improve the app’s design, functionality, and performance  
+- Identify and fix technical issues  
+- Respond to user requests and feedback  
 
-### Jekyll Themes
+We **never** sell, rent, or share your information for advertising or tracking.
 
-Your Pages site will use the layout and styles from the Jekyll theme you have selected in your [repository settings](https://github.com/shahwaiz90/shahwaiz90.github.io/settings). The name of this theme is saved in the Jekyll `_config.yml` configuration file.
+---
 
-### Support or Contact
+## 3. Data Storage and Security
 
-Having trouble with Pages? Check out our [documentation](https://help.github.com/categories/github-pages-basics/) or [contact support](https://github.com/contact) and we’ll help you sort it out.
+- All Quran text, translations, and tafseer data are stored **locally** on your device.  
+- No personal information is transmitted to our servers.  
+- Temporary preferences (e.g., theme, last-read verse) remain only on your device.  
+- We take reasonable measures to keep your data secure and private.
+
+---
+
+## 4. Third-Party Services
+
+To ensure quality and performance, Easy Quran may use trusted third-party tools:
+- **Google Play Services** – app updates & delivery  
+- **Firebase Analytics / Crashlytics** – crash reports & anonymous performance metrics  
+
+These tools may collect limited technical data as per their policies:
+- [Google Privacy Policy](https://policies.google.com/privacy)  
+- [Firebase Privacy Policy](https://firebase.google.com/support/privacy)
+
+---
+
+## 5. Children’s Privacy
+
+Easy Quran is safe for **all ages**.  
+We do not collect or request personal data from children under 13.  
+The app contains **no ads**, **no tracking**, and **no in-app purchases**.
+
+---
+
+## 6. Links to External Sources
+
+The app may include references or links to external Quran repositories or resources.  
+We are not responsible for the privacy practices or content of external websites.
+
+---
+
+## 7. Consent
+
+By using **Easy Quran**, you agree to the terms of this Privacy Policy.  
+If you do not agree, please discontinue using the app.
+
+---
+
+## 8. Updates to This Policy
+
+We may occasionally update this Privacy Policy.  
+The latest version will always be available at:  
+👉 [https://shahwaiz90.github.io/easyquran/privacy-policy.html](https://shahwaiz90.github.io/easyquran/privacy-policy.html)
+
+---
+
+## 9. Contact Us
+
+If you have any questions, suggestions, or concerns about this Privacy Policy, please contact us:  
+
+📧 **ahmadshahwaiz@gmail.com**
+
+---
+
+**Easy Quran** – Read, Listen & Understand the Quran Easily  
+© 2025 Easy Quran. All rights reserved.
