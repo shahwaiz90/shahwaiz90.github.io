@@ -84,7 +84,7 @@ If you do not agree, please discontinue using the app.
 
 We may occasionally update this Privacy Policy.  
 The latest version will always be available at:  
-👉 https://shahwaiz90.github.io
+👉 https://shahwaiz90.github.io/easyquran/
 
 ---
 
