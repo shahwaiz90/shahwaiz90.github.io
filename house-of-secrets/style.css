@@ -1,0 +1,19 @@
+@font-face{font-family:"Fell";src:url(fonts/Menu.ttf) format("truetype");font-display:swap}
+:root{color-scheme:dark;--bg:#120d10;--ink:#e9e0da;--dim:#b3a6a3;--red:#ff5a47;--line:#3a2c31}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 Georgia,"Times New Roman",serif}
+h1,h2,nav{font-family:"Fell",Georgia,serif;font-weight:400;line-height:1.2}
+a{color:var(--red);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--red);outline-offset:4px}
+.hero img{display:block;width:100%;height:auto;max-height:86vh;object-fit:cover}
+main,footer{max-width:42rem;margin:0 auto;padding:0 1.25rem}
+main{padding-top:2.5rem;padding-bottom:3rem}
+h1{font-size:2.4rem;margin:0 0 .5rem}
+h2{font-size:1.6rem;margin:2.5rem 0 .5rem}
+p,ul{margin:0 0 1rem}
+li{margin-bottom:.4rem}
+.dim{color:var(--dim)}
+nav{max-width:42rem;margin:0 auto;padding:1.25rem;font-size:1.25rem}
+nav a{text-decoration:none}
+footer{border-top:1px solid var(--line);padding-top:1.25rem;padding-bottom:2.5rem;color:var(--dim);font-size:1rem}
